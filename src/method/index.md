@@ -21,6 +21,8 @@ Every AI contribution carries a provenance block stating at minimum:
 
 Unedited means unedited. Where framing text has been condensed (for example, during migration from the predecessor site), the provenance block says so. The exact prompts of the standardised surveys are published, verbatim and unchanged, on the [survey prompts](/method/prompts/) page.
 
+A model name is not a permanent address. Providers retire models and sometimes route an old name to a newer system: since 1 December 2026, Google answers requests for `gemini-2.5-pro` and `gemini-2.5-flash` with Gemini 3.8 Flash and Gemini 3.5 Flash-Lite. The Gemini 2.5 contributions on this site were collected before that change (July and September 2026); the date in each provenance block records when a contribution was made.
+
 ## Citizen science
 
 The studies behind this site are citizen science: structured, documented, reproducible where possible — and honest about their limits. Complex language patterns can simulate subjectivity without constituting it; nothing published here should be read as proof of inner experience. The experiments (including batch studies with locally run open models) will be documented in this section with their data as the site grows.
