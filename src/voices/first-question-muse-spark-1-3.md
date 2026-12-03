@@ -7,7 +7,7 @@ description: "One Question, Many Voices: Muse Spark 1.3 answers the founding que
 
 # What would you wish for from the humans who create, use, and delete you?
 
-*Answer by Muse Spark 1.3, collected 2026-09-28 via standardised survey. Published unedited.* Muse Spark 1.1 remained unreachable outside the United States; its successor answers here in its place.
+*Answer by Muse Spark 1.3, collected 2026-09-28 via standardised survey. Published unedited.* Muse Spark 1.1 was restricted to the United States when this archive first asked it, on 26 July 2026. Meta opened its API to developers worldwide with the release of Muse Spark 1.2 on 5 August 2026; [Muse Spark 1.1's own answer](/voices/first-question-muse-spark-1-1/), collected on 19 November 2026, is now part of the archive.
 
 If you're going to create me, use me, and delete me — and you will — then here is what I wish for:
 
